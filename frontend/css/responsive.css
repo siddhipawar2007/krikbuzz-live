@@ -1,0 +1,6 @@
+@media (max-width: 576px) {
+  .score { font-size: 2.4rem; }
+  .ball { width: 2rem; height: 2rem; }
+  .chat-log { height: 260px; }
+  .table { font-size: .82rem; }
+}
